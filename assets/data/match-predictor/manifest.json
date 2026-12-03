@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-02T01:57:11.797937+00:00",
+  "generated_at": "2026-12-03T00:16:23.378847+00:00",
   "timezone": "Europe/Rome",
-  "latest_date": "2026-12-02",
+  "latest_date": "2026-12-03",
   "dates": [
+    {
+      "date": "2026-12-03",
+      "file": "2026-12-03.json",
+      "generated_at": "2026-12-03T00:14:12.202229+00:00",
+      "refreshed_at": "2026-12-03T00:16:23.250828+00:00",
+      "expires_at": "2026-12-04T00:14:12.202246+00:00",
+      "matches": 159,
+      "final_matches": 0,
+      "standings_file": "2026-12-03.standings.json",
+      "standings_stamp": "2026-12-03T00:16:23.250828+00:00",
+      "app_file": "2026-12-03.app.json"
+    },
     {
       "date": "2026-12-02",
       "file": "2026-12-02.json",
       "generated_at": "2026-12-02T01:55:22.478763+00:00",
-      "refreshed_at": "2026-12-02T01:57:11.618738+00:00",
+      "refreshed_at": "2026-12-03T00:16:19.641826+00:00",
       "expires_at": "2026-12-03T01:55:22.478781+00:00",
       "matches": 292,
-      "final_matches": 2,
+      "final_matches": 268,
       "standings_file": "2026-12-02.standings.json",
-      "standings_stamp": "2026-12-02T01:57:11.618738+00:00",
+      "standings_stamp": "2026-12-03T00:16:19.641826+00:00",
       "app_file": "2026-12-02.app.json"
-    },
-    {
-      "date": "2026-12-01",
-      "file": "2026-12-01.json",
-      "generated_at": "2026-12-01T05:50:20.000484+00:00",
-      "refreshed_at": "2026-12-02T01:57:03.970676+00:00",
-      "expires_at": "2026-12-02T05:50:20.000505+00:00",
-      "matches": 226,
-      "final_matches": 213,
-      "standings_file": "2026-12-01.standings.json",
-      "standings_stamp": "2026-12-02T01:57:03.970676+00:00",
-      "app_file": "2026-12-01.app.json"
     }
   ]
 }
