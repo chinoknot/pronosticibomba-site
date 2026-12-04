@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:29:22.628484+00:00",
+  "generated_at": "2026-12-04T13:31:58.911258+00:00",
   "timezone": "Europe/Rome",
   "latest_date": "2026-12-04",
   "dates": [
@@ -7,12 +7,12 @@
       "date": "2026-12-04",
       "file": "2026-12-04.json",
       "generated_at": "2026-12-04T01:29:13.896209+00:00",
-      "refreshed_at": "2026-12-04T01:29:22.377682+00:00",
+      "refreshed_at": "2026-12-04T13:31:58.694227+00:00",
       "expires_at": "2026-12-05T01:29:13.896234+00:00",
       "matches": 337,
-      "final_matches": 1,
+      "final_matches": 55,
       "standings_file": "2026-12-04.standings.json",
-      "standings_stamp": "2026-12-04T01:29:22.377682+00:00",
+      "standings_stamp": "2026-12-04T13:31:58.694227+00:00",
       "app_file": "2026-12-04.app.json"
     }
   ]
