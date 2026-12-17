@@ -23623,13 +23623,13 @@
       "home_logo": "https://media.api-sports.io/football/teams/28293.png",
       "away_logo": "https://media.api-sports.io/football/teams/17743.png",
       "league_logo": "https://media.api-sports.io/football/leagues/344.png",
-      "status_short": "1H",
-      "status_long": "First Half",
+      "status_short": "FT",
+      "status_long": "Match Finished",
       "goals_home": 1,
-      "goals_away": 1,
-      "total_corners": null,
-      "total_yellows": null,
-      "final_score": "1-1",
+      "goals_away": 4,
+      "total_corners": 15.0,
+      "total_yellows": 7.0,
+      "final_score": "1-4",
       "home_team_id": 28293,
       "away_team_id": 17743,
       "league_id": 344,
@@ -23845,5 +23845,5 @@
   ],
   "timezone": "Europe/Rome",
   "expires_at": "2026-12-17T05:54:22.615810+00:00",
-  "refreshed_at": "2026-12-16T23:30:59.731075+00:00"
+  "refreshed_at": "2026-12-17T05:08:02.829510+00:00"
 }
