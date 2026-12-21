@@ -15,13 +15,13 @@
       "home_logo": "https://media.api-sports.io/football/teams/25288.png",
       "away_logo": "https://media.api-sports.io/football/teams/22793.png",
       "league_logo": "https://media.api-sports.io/football/leagues/1048.png",
-      "status_short": "NS",
-      "status_long": "Not Started",
-      "goals_home": null,
-      "goals_away": null,
+      "status_short": "FT",
+      "status_long": "Match Finished",
+      "goals_home": 3,
+      "goals_away": 2,
       "total_corners": null,
       "total_yellows": null,
-      "final_score": "",
+      "final_score": "3-2",
       "home_team_id": 25288,
       "away_team_id": 22793,
       "league_id": 1048,
@@ -155,8 +155,8 @@
       ],
       "kickoff_at": "2026-12-21T00:00:00+01:00",
       "kickoff_ts": 1797807600,
-      "ht_goals_home": null,
-      "ht_goals_away": null
+      "ht_goals_home": 2,
+      "ht_goals_away": 2
     },
     {
       "fixture_id": 1659614,
@@ -169,13 +169,13 @@
       "home_logo": "https://media.api-sports.io/football/teams/3447.png",
       "away_logo": "https://media.api-sports.io/football/teams/3443.png",
       "league_logo": "https://media.api-sports.io/football/leagues/322.png",
-      "status_short": "1H",
-      "status_long": "First Half",
-      "goals_home": 0,
+      "status_short": "FT",
+      "status_long": "Match Finished",
+      "goals_home": 2,
       "goals_away": 0,
       "total_corners": null,
       "total_yellows": null,
-      "final_score": "0-0",
+      "final_score": "2-0",
       "home_team_id": 3447,
       "away_team_id": 3443,
       "league_id": 322,
@@ -332,13 +332,13 @@
       "home_logo": "https://media.api-sports.io/football/teams/8235.png",
       "away_logo": "https://media.api-sports.io/football/teams/8242.png",
       "league_logo": "https://media.api-sports.io/football/leagues/421.png",
-      "status_short": "NS",
-      "status_long": "Not Started",
-      "goals_home": null,
-      "goals_away": null,
+      "status_short": "FT",
+      "status_long": "Match Finished",
+      "goals_home": 6,
+      "goals_away": 0,
       "total_corners": null,
       "total_yellows": null,
-      "final_score": "",
+      "final_score": "6-0",
       "home_team_id": 8235,
       "away_team_id": 8242,
       "league_id": 421,
@@ -455,8 +455,8 @@
       ],
       "kickoff_at": "2026-12-21T01:00:00+01:00",
       "kickoff_ts": 1797811200,
-      "ht_goals_home": null,
-      "ht_goals_away": null
+      "ht_goals_home": 4,
+      "ht_goals_away": 0
     },
     {
       "fixture_id": 1657024,
@@ -469,13 +469,13 @@
       "home_logo": "https://media.api-sports.io/football/teams/3665.png",
       "away_logo": "https://media.api-sports.io/football/teams/3667.png",
       "league_logo": "https://media.api-sports.io/football/leagues/339.png",
-      "status_short": "NS",
-      "status_long": "Not Started",
-      "goals_home": null,
-      "goals_away": null,
+      "status_short": "FT",
+      "status_long": "Match Finished",
+      "goals_home": 1,
+      "goals_away": 1,
       "total_corners": null,
       "total_yellows": null,
-      "final_score": "",
+      "final_score": "1-1",
       "home_team_id": 3665,
       "away_team_id": 3667,
       "league_id": 339,
@@ -618,8 +618,8 @@
       ],
       "kickoff_at": "2026-12-21T01:00:00+01:00",
       "kickoff_ts": 1797811200,
-      "ht_goals_home": null,
-      "ht_goals_away": null
+      "ht_goals_home": 1,
+      "ht_goals_away": 0
     },
     {
       "fixture_id": 1593725,
@@ -6374,8 +6374,8 @@
           5.9
         ]
       ],
-      "kickoff_at": "2026-12-21T14:00:00+01:00",
-      "kickoff_ts": 1797858000,
+      "kickoff_at": "2026-12-21T11:00:00+01:00",
+      "kickoff_ts": 1797847200,
       "ht_goals_home": null,
       "ht_goals_away": null
     },
@@ -9246,8 +9246,8 @@
           6.6
         ]
       ],
-      "kickoff_at": "2026-12-21T15:35:00+01:00",
-      "kickoff_ts": 1797863700,
+      "kickoff_at": "2026-12-21T13:00:00+01:00",
+      "kickoff_ts": 1797854400,
       "ht_goals_home": null,
       "ht_goals_away": null
     },
@@ -17849,5 +17849,5 @@
   ],
   "timezone": "Europe/Rome",
   "expires_at": "2026-12-21T23:19:23.199010+00:00",
-  "refreshed_at": "2026-12-20T23:24:07.249050+00:00"
+  "refreshed_at": "2026-12-21T04:42:00.388868+00:00"
 }
