@@ -15,13 +15,13 @@
       "home_logo": "https://media.api-sports.io/football/teams/14868.png",
       "away_logo": "https://media.api-sports.io/football/teams/14879.png",
       "league_logo": "https://media.api-sports.io/football/leagues/673.png",
-      "status_short": "NS",
-      "status_long": "Not Started",
-      "goals_home": null,
-      "goals_away": null,
+      "status_short": "FT",
+      "status_long": "Match Finished",
+      "goals_home": 3,
+      "goals_away": 3,
       "total_corners": null,
       "total_yellows": null,
-      "final_score": "",
+      "final_score": "3-3",
       "home_team_id": 14868,
       "away_team_id": 14879,
       "league_id": 673,
@@ -222,8 +222,8 @@
       ],
       "kickoff_at": "2026-12-23T03:00:00+01:00",
       "kickoff_ts": 1797991200,
-      "ht_goals_home": null,
-      "ht_goals_away": null
+      "ht_goals_home": 1,
+      "ht_goals_away": 2
     },
     {
       "fixture_id": 1622896,
@@ -3195,8 +3195,8 @@
           6.9
         ]
       ],
-      "kickoff_at": "2026-12-23T12:30:00+01:00",
-      "kickoff_ts": 1798025400,
+      "kickoff_at": "2026-12-23T14:30:00+01:00",
+      "kickoff_ts": 1798032600,
       "ht_goals_home": null,
       "ht_goals_away": null
     },
@@ -4050,8 +4050,8 @@
           7.1
         ]
       ],
-      "kickoff_at": "2026-12-23T13:00:00+01:00",
-      "kickoff_ts": 1798027200,
+      "kickoff_at": "2026-12-23T14:00:00+01:00",
+      "kickoff_ts": 1798030800,
       "ht_goals_home": null,
       "ht_goals_away": null
     },
@@ -7031,8 +7031,8 @@
           8.0
         ]
       ],
-      "kickoff_at": "2026-12-23T14:00:00+01:00",
-      "kickoff_ts": 1798030800,
+      "kickoff_at": "2026-12-23T15:30:00+01:00",
+      "kickoff_ts": 1798036200,
       "ht_goals_home": null,
       "ht_goals_away": null
     },
@@ -8141,8 +8141,8 @@
       "home_logo": "https://media.api-sports.io/football/teams/9114.png",
       "away_logo": "https://media.api-sports.io/football/teams/9113.png",
       "league_logo": "https://media.api-sports.io/football/leagues/425.png",
-      "status_short": "NS",
-      "status_long": "Not Started",
+      "status_short": "PST",
+      "status_long": "Match Postponed",
       "goals_home": null,
       "goals_away": null,
       "total_corners": null,
@@ -8295,8 +8295,8 @@
       "home_logo": "https://media.api-sports.io/football/teams/9118.png",
       "away_logo": "https://media.api-sports.io/football/teams/9111.png",
       "league_logo": "https://media.api-sports.io/football/leagues/425.png",
-      "status_short": "NS",
-      "status_long": "Not Started",
+      "status_short": "PST",
+      "status_long": "Match Postponed",
       "goals_home": null,
       "goals_away": null,
       "total_corners": null,
@@ -8449,8 +8449,8 @@
       "home_logo": "https://media.api-sports.io/football/teams/15301.png",
       "away_logo": "https://media.api-sports.io/football/teams/8040.png",
       "league_logo": "https://media.api-sports.io/football/leagues/425.png",
-      "status_short": "NS",
-      "status_long": "Not Started",
+      "status_short": "PST",
+      "status_long": "Match Postponed",
       "goals_home": null,
       "goals_away": null,
       "total_corners": null,
@@ -8603,8 +8603,8 @@
       "home_logo": "https://media.api-sports.io/football/teams/9123.png",
       "away_logo": "https://media.api-sports.io/football/teams/8019.png",
       "league_logo": "https://media.api-sports.io/football/leagues/425.png",
-      "status_short": "NS",
-      "status_long": "Not Started",
+      "status_short": "PST",
+      "status_long": "Match Postponed",
       "goals_home": null,
       "goals_away": null,
       "total_corners": null,
@@ -10015,8 +10015,8 @@
           8.1
         ]
       ],
-      "kickoff_at": "2026-12-23T14:00:00+01:00",
-      "kickoff_ts": 1798030800,
+      "kickoff_at": "2026-12-27T14:00:00+01:00",
+      "kickoff_ts": 1798376400,
       "ht_goals_home": null,
       "ht_goals_away": null
     },
@@ -10169,8 +10169,8 @@
           8.6
         ]
       ],
-      "kickoff_at": "2026-12-23T14:00:00+01:00",
-      "kickoff_ts": 1798030800,
+      "kickoff_at": "2026-12-26T14:00:00+01:00",
+      "kickoff_ts": 1798290000,
       "ht_goals_home": null,
       "ht_goals_away": null
     },
@@ -13695,8 +13695,8 @@
           9.3
         ]
       ],
-      "kickoff_at": "2026-12-23T16:30:00+01:00",
-      "kickoff_ts": 1798039800,
+      "kickoff_at": "2026-12-24T16:30:00+01:00",
+      "kickoff_ts": 1798126200,
       "ht_goals_home": null,
       "ht_goals_away": null
     },
@@ -14311,8 +14311,8 @@
           9.2
         ]
       ],
-      "kickoff_at": "2026-12-23T16:30:00+01:00",
-      "kickoff_ts": 1798039800,
+      "kickoff_at": "2026-12-24T16:30:00+01:00",
+      "kickoff_ts": 1798126200,
       "ht_goals_home": null,
       "ht_goals_away": null
     },
@@ -21638,5 +21638,5 @@
   ],
   "timezone": "Europe/Rome",
   "expires_at": "2026-12-23T23:54:35.928743+00:00",
-  "refreshed_at": "2026-12-22T23:55:16.838667+00:00"
+  "refreshed_at": "2026-12-23T05:19:09.403606+00:00"
 }
