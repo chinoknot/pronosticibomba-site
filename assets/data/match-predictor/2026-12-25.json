@@ -4783,13 +4783,13 @@
       "home_logo": "https://media.api-sports.io/football/teams/2617.png",
       "away_logo": "https://media.api-sports.io/football/teams/18032.png",
       "league_logo": "https://media.api-sports.io/football/leagues/887.png",
-      "status_short": "NS",
-      "status_long": "Not Started",
-      "goals_home": null,
-      "goals_away": null,
+      "status_short": "FT",
+      "status_long": "Match Finished",
+      "goals_home": 1,
+      "goals_away": 1,
       "total_corners": null,
       "total_yellows": null,
-      "final_score": "",
+      "final_score": "1-1",
       "home_team_id": 2617,
       "away_team_id": 18032,
       "league_id": 887,
@@ -4921,10 +4921,10 @@
           7.9
         ]
       ],
-      "kickoff_at": "2026-12-25T13:30:00+01:00",
-      "kickoff_ts": 1798201800,
-      "ht_goals_home": null,
-      "ht_goals_away": null
+      "kickoff_at": "2026-12-24T13:30:00+01:00",
+      "kickoff_ts": 1798115400,
+      "ht_goals_home": 1,
+      "ht_goals_away": 0
     },
     {
       "fixture_id": 1594956,
@@ -12627,5 +12627,5 @@
   ],
   "timezone": "Europe/Rome",
   "expires_at": "2026-12-26T00:06:39.419559+00:00",
-  "refreshed_at": "2026-12-25T00:07:13.017188+00:00"
+  "refreshed_at": "2026-12-25T05:07:41.863666+00:00"
 }
