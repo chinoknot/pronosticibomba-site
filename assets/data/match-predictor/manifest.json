@@ -1,18 +1,30 @@
 {
-  "generated_at": "2026-12-29T18:39:08.666866+00:00",
+  "generated_at": "2026-12-30T00:24:51.595819+00:00",
   "timezone": "Europe/Rome",
-  "latest_date": "2026-12-29",
+  "latest_date": "2026-12-30",
   "dates": [
+    {
+      "date": "2026-12-30",
+      "file": "2026-12-30.json",
+      "generated_at": "2026-12-30T00:24:00.284062+00:00",
+      "refreshed_at": "2026-12-30T00:24:51.545174+00:00",
+      "expires_at": "2026-12-31T00:24:00.284077+00:00",
+      "matches": 89,
+      "final_matches": 0,
+      "standings_file": "2026-12-30.standings.json",
+      "standings_stamp": "2026-12-30T00:24:51.545174+00:00",
+      "app_file": "2026-12-30.app.json"
+    },
     {
       "date": "2026-12-29",
       "file": "2026-12-29.json",
       "generated_at": "2026-12-29T02:22:08.118184+00:00",
-      "refreshed_at": "2026-12-29T18:39:08.593267+00:00",
+      "refreshed_at": "2026-12-30T00:24:49.288550+00:00",
       "expires_at": "2026-12-30T02:22:08.118200+00:00",
       "matches": 107,
-      "final_matches": 40,
+      "final_matches": 103,
       "standings_file": "2026-12-29.standings.json",
-      "standings_stamp": "2026-12-29T18:39:08.593267+00:00",
+      "standings_stamp": "2026-12-30T00:24:49.288550+00:00",
       "app_file": "2026-12-29.app.json"
     }
   ]
