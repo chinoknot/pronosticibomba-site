@@ -143,13 +143,13 @@
       "home_logo": "https://media.api-sports.io/football/teams/7787.png",
       "away_logo": "https://media.api-sports.io/football/teams/12949.png",
       "league_logo": "https://media.api-sports.io/football/leagues/667.png",
-      "status_short": "NS",
-      "status_long": "Not Started",
-      "goals_home": null,
-      "goals_away": null,
+      "status_short": "FT",
+      "status_long": "Match Finished",
+      "goals_home": 0,
+      "goals_away": 0,
       "total_corners": null,
       "total_yellows": null,
-      "final_score": "",
+      "final_score": "0-0",
       "home_team_id": 7787,
       "away_team_id": 12949,
       "league_id": 667,
@@ -255,8 +255,8 @@
           8.3
         ]
       ],
-      "kickoff_at": "2026-12-31T00:00:00+01:00",
-      "kickoff_ts": 1798671600,
+      "kickoff_at": "2026-12-30T19:00:00+01:00",
+      "kickoff_ts": 1798653600,
       "ht_goals_home": 0,
       "ht_goals_away": 0
     },
@@ -425,13 +425,13 @@
       "home_logo": "https://media.api-sports.io/football/teams/820.png",
       "away_logo": "https://media.api-sports.io/football/teams/816.png",
       "league_logo": "https://media.api-sports.io/football/leagues/162.png",
-      "status_short": "NS",
-      "status_long": "Not Started",
-      "goals_home": null,
-      "goals_away": null,
+      "status_short": "FT",
+      "status_long": "Match Finished",
+      "goals_home": 1,
+      "goals_away": 1,
       "total_corners": null,
       "total_yellows": null,
-      "final_score": "",
+      "final_score": "1-1",
       "home_team_id": 820,
       "away_team_id": 816,
       "league_id": 162,
@@ -565,8 +565,8 @@
       ],
       "kickoff_at": "2026-12-31T03:00:00+01:00",
       "kickoff_ts": 1798682400,
-      "ht_goals_home": null,
-      "ht_goals_away": null
+      "ht_goals_home": 0,
+      "ht_goals_away": 1
     },
     {
       "fixture_id": 1632147,
@@ -579,13 +579,13 @@
       "home_logo": "https://media.api-sports.io/football/teams/22292.png",
       "away_logo": "https://media.api-sports.io/football/teams/1971.png",
       "league_logo": "https://media.api-sports.io/football/leagues/190.png",
-      "status_short": "NS",
-      "status_long": "Not Started",
-      "goals_home": null,
-      "goals_away": null,
+      "status_short": "FT",
+      "status_long": "Match Finished",
+      "goals_home": 0,
+      "goals_away": 1,
       "total_corners": null,
       "total_yellows": null,
-      "final_score": "",
+      "final_score": "0-1",
       "home_team_id": 22292,
       "away_team_id": 1971,
       "league_id": 190,
@@ -719,8 +719,8 @@
       ],
       "kickoff_at": "2026-12-31T06:15:00+01:00",
       "kickoff_ts": 1798694100,
-      "ht_goals_home": null,
-      "ht_goals_away": null
+      "ht_goals_home": 0,
+      "ht_goals_away": 0
     },
     {
       "fixture_id": 1593732,
@@ -733,13 +733,13 @@
       "home_logo": "https://media.api-sports.io/football/teams/941.png",
       "away_logo": "https://media.api-sports.io/football/teams/945.png",
       "league_logo": "https://media.api-sports.io/football/leagues/188.png",
-      "status_short": "NS",
-      "status_long": "Not Started",
-      "goals_home": null,
-      "goals_away": null,
-      "total_corners": null,
-      "total_yellows": null,
-      "final_score": "",
+      "status_short": "FT",
+      "status_long": "Match Finished",
+      "goals_home": 2,
+      "goals_away": 5,
+      "total_corners": 9.0,
+      "total_yellows": 3.0,
+      "final_score": "2-5",
       "home_team_id": 941,
       "away_team_id": 945,
       "league_id": 188,
@@ -979,8 +979,8 @@
       ],
       "kickoff_at": "2026-12-31T09:00:00+01:00",
       "kickoff_ts": 1798704000,
-      "ht_goals_home": null,
-      "ht_goals_away": null
+      "ht_goals_home": 0,
+      "ht_goals_away": 2
     },
     {
       "fixture_id": 1651280,
@@ -3771,8 +3771,8 @@
           8.1
         ]
       ],
-      "kickoff_at": "2026-12-31T14:00:00+01:00",
-      "kickoff_ts": 1798722000,
+      "kickoff_at": "2026-12-31T12:00:00+01:00",
+      "kickoff_ts": 1798714800,
       "ht_goals_home": null,
       "ht_goals_away": null
     },
@@ -4339,8 +4339,8 @@
           8.4
         ]
       ],
-      "kickoff_at": "2026-12-31T14:15:00+01:00",
-      "kickoff_ts": 1798722900,
+      "kickoff_at": "2026-12-31T14:00:00+01:00",
+      "kickoff_ts": 1798722000,
       "ht_goals_home": null,
       "ht_goals_away": null
     },
@@ -4784,8 +4784,8 @@
           6.5
         ]
       ],
-      "kickoff_at": "2026-12-31T15:00:00+01:00",
-      "kickoff_ts": 1798725600,
+      "kickoff_at": "2026-12-31T12:15:00+01:00",
+      "kickoff_ts": 1798715700,
       "ht_goals_home": null,
       "ht_goals_away": null
     },
@@ -7358,8 +7358,8 @@
           6.1
         ]
       ],
-      "kickoff_at": "2026-12-31T17:00:00+01:00",
-      "kickoff_ts": 1798732800,
+      "kickoff_at": "2026-12-31T18:15:00+01:00",
+      "kickoff_ts": 1798737300,
       "ht_goals_home": null,
       "ht_goals_away": null
     },
@@ -8815,5 +8815,5 @@
   ],
   "timezone": "Europe/Rome",
   "expires_at": "2027-01-01T02:22:41.720436+00:00",
-  "refreshed_at": "2026-12-31T02:22:43.851408+00:00"
+  "refreshed_at": "2026-12-31T10:23:36.986471+00:00"
 }
